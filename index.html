@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELEGANZA INTERIORS — Kitchens, Bedrooms &amp; Custom Furniture</title>
+<meta name="description" content="ELEGANZA INTERIORS designs and manufactures premium kitchens, bedrooms, living rooms and custom furniture.">
+
+<!-- Preconnect for speed -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand" aria-label="ELEGANZA INTERIORS — Home">
+      <img src="image/logo.png" alt="ELEGANZA INTERIORS logo" class="logo-main" width="46" height="46" loading="eager">
+      <span class="brand-name">ELEGANZA<span class="brand-name-thin"> INTERIORS</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="nav_home" class="active">Home</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#kitchen" data-i18n="nav_kitchen">Kitchen</a>
+      <a href="#bedroom" data-i18n="nav_bedroom">Bedroom</a>
+      <a href="#livingroom" data-i18n="nav_livingroom">Living Room</a>
+      <a href="#wallunit" data-i18n="nav_wallunit">Wall Unit</a>
+      <a href="#furnitures" data-i18n="nav_furnitures">Furnitures</a>
+      <a href="#contact" data-i18n="nav_contact">Contact us</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button id="langToggle" class="lang-btn" aria-label="Switch language" title="Switch language">
+        <span id="langBtnText">العربية</span>
+      </button>
+      <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <img src="image/homedecor.jpg" alt="homedecor" class="hero-bg" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-content" data-reveal>
+    <p class="hero-eyebrow" data-i18n="hero_eyebrow">Interior Design &amp; Custom Furniture</p>
+    <h1 data-i18n="hero_title">Spaces Designed<br>Around Your Life</h1>
+    <p class="hero-sub" data-i18n="hero_sub">Kitchens, bedrooms, living rooms and bespoke furniture — crafted with precision, finished with care.</p>
+    <div class="hero-cta">
+      <a href="#kitchen" class="btn btn-primary" data-i18n="hero_cta1">View Our Work</a>
+      <a href="#contact" class="btn btn-ghost" data-i18n="hero_cta2">Get In Touch</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-image" data-reveal>
+      <img src="image/homedecor1.jpg" alt="homedecor1" loading="lazy">
+      <div class="about-image-frame"></div>
+    </div>
+    <div class="about-text" data-reveal>
+      <p class="section-eyebrow" data-i18n="about_eyebrow">Who We Are</p>
+      <h2 data-i18n="about_title">Crafting Interiors That Last</h2>
+      <p data-i18n="about_p1">ELEGANZA INTERIORS specializes in creating exceptional interior spaces tailored to your lifestyle and needs. We design and manufacture high-quality kitchens, bedrooms, living rooms, office furniture, wardrobes, and custom furniture solutions.</p>
+      <p data-i18n="about_p2">Combining creativity, functionality, and premium craftsmanship, every project reflects our commitment to excellence, attention to detail, and modern design. From concept to installation, we transform your vision into elegant, comfortable, and timeless interiors.</p>
+      <p class="about-highlight" data-i18n="about_p3">Every project is designed to exceed expectations and bring your vision to life.</p>
+      <button class="btn btn-outline" id="feedbackBtnAbout" data-i18n="send_feedback">Send Feedback</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== GALLERY SECTIONS ===================== -->
+<section class="gallery-section" id="kitchen">
+  <div class="section-head" data-reveal>
+    <p class="section-eyebrow" data-i18n="gallery_eyebrow">Our Portfolio</p>
+    <h2 data-i18n="nav_kitchen">Kitchen</h2>
+  </div>
+  <div class="gallery-grid" id="grid-kitchen"></div>
+</section>
+
+<section class="gallery-section alt" id="bedroom">
+  <div class="section-head" data-reveal>
+    <p class="section-eyebrow" data-i18n="gallery_eyebrow">Our Portfolio</p>
+    <h2 data-i18n="nav_bedroom">Bedroom</h2>
+  </div>
+  <div class="gallery-grid" id="grid-bedroom"></div>
+</section>
+
+<section class="gallery-section" id="livingroom">
+  <div class="section-head" data-reveal>
+    <p class="section-eyebrow" data-i18n="gallery_eyebrow">Our Portfolio</p>
+    <h2 data-i18n="nav_livingroom">Living Room</h2>
+  </div>
+  <div class="gallery-grid" id="grid-livingroom"></div>
+</section>
+
+<section class="gallery-section alt" id="wallunit">
+  <div class="section-head" data-reveal>
+    <p class="section-eyebrow" data-i18n="gallery_eyebrow">Our Portfolio</p>
+    <h2 data-i18n="nav_wallunit">Wall Unit</h2>
+  </div>
+  <div class="gallery-grid" id="grid-wallunit"></div>
+</section>
+
+<section class="gallery-section" id="furnitures">
+  <div class="section-head" data-reveal>
+    <p class="section-eyebrow" data-i18n="gallery_eyebrow">Our Portfolio</p>
+    <h2 data-i18n="nav_furnitures">Furnitures</h2>
+  </div>
+  <div class="gallery-grid" id="grid-furnitures"></div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-text" data-reveal>
+      <p class="section-eyebrow" data-i18n="contact_eyebrow">Let's Talk</p>
+      <h2 data-i18n="contact_title">Start Your Project</h2>
+      <p data-i18n="contact_sub">Tell us about your space and we'll get back to you shortly.</p>
+      <ul class="contact-list">
+        <li><span data-i18n="footer_addr_label">Address:</span> <span data-i18n="footer_addr_val">XXXXXXXXXXX</span></li>
+        <li><span data-i18n="footer_tel_label">Tel:</span> <span dir="ltr">+961 XXXXXXXX</span></li>
+        <li><span data-i18n="footer_mail_label">Mail:</span> info@namecompany.com</li>
+      </ul>
+    </div>
+    <form class="contact-form" id="contactForm" data-reveal>
+      <div class="form-row">
+        <label for="cName" data-i18n="form_name">Name</label>
+        <input type="text" id="cName" name="name" required>
+      </div>
+      <div class="form-row">
+        <label for="cEmail" data-i18n="form_email">Email</label>
+        <input type="email" id="cEmail" name="email" required>
+      </div>
+      <div class="form-row">
+        <label for="cMsg" data-i18n="form_message">Message</label>
+        <textarea id="cMsg" name="message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary full" data-i18n="form_send">Send Message</button>
+      <p class="form-note" id="formNote" data-i18n="form_note" hidden>Thank you — your message has been noted.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="image/logo.png" alt="ELEGANZA INTERIORS" class="footer-logo" width="40" height="40" loading="lazy">
+      <span>ELEGANZA <span class="brand-name-thin">INTERIORS</span></span>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_contact">Contact</h4>
+      <p><span data-i18n="footer_addr_label">Address:</span> <span data-i18n="footer_addr_val">XXXXXXXXXXX</span></p>
+      <p><span data-i18n="footer_tel_label">Tel:</span> <span dir="ltr">+961 XXXXXXXX</span></p>
+      <p><span data-i18n="footer_mail_label">Mail:</span> info@namecompany.com</p>
+      <p>namecompany@gmail.com</p>
+    </div>
+    <div class="footer-col">
+      <h4 data-i18n="footer_links">Quick Links</h4>
+      <a href="#kitchen" data-i18n="nav_kitchen">Kitchen</a>
+      <a href="#bedroom" data-i18n="nav_bedroom">Bedroom</a>
+      <a href="#livingroom" data-i18n="nav_livingroom">Living Room</a>
+      <a href="#furnitures" data-i18n="nav_furnitures">Furnitures</a>
+    </div>
+    <div class="footer-col">
+      <button class="btn btn-outline small" id="feedbackBtnFooter" data-i18n="send_feedback">Send Feedback</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p><span data-i18n="footer_rights">© 2026 ELEGANZA INTERIORS. All rights reserved.</span></p>
+  </div>
+</footer>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <button class="lightbox-nav prev" id="lightboxPrev" aria-label="Previous">&#10094;</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-nav next" id="lightboxNext" aria-label="Next">&#10095;</button>
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
